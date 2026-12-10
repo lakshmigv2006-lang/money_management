@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # FinTrack – Personal Expense Management System
 
@@ -38,3 +39,7 @@ application that helps users track income and expenses.
 - User authentication
 - Monthly reports
 - Budget management
+=======
+# money_management
+Money management is the strategic process of budgeting, saving, investing, and tracking your spending to maximize the value of your income and achieve long-term financial stability.
+>>>>>>> 94618232c22674c844bb9f85715a5b39bbef6555
